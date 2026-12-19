@@ -48,6 +48,10 @@ The response is `{"valid":true,"app_id":"my-app","expires_at":"..."}` for a vali
 
 The home page also provides a browser form for checking a key and app ID. The API endpoints are authenticated; do not expose the API tokens in frontend code.
 
+## Key generator UI
+
+Open `/generator.php` to issue a key from the browser. The form requires the `GETKEY_ADMIN_TOKEN`, associates the key with an app ID, and optionally accepts an expiry from 1 to 3650 days. It shows the raw key only in the creation response; use HTTPS and save the key because only its hash is stored.
+
 ## Run locally
 
 ```sh

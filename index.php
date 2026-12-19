@@ -37,7 +37,10 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST' && ($_POST['action'] ?? '') ==
         * { box-sizing: border-box; }
         body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 28px 18px; background: radial-gradient(ellipse at 50% 0, #263364 0, #0b1020 55%); }
         main { width: min(100%, 520px); }
-        .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; font-size: 15px; font-weight: 700; letter-spacing: .04em; }
+        .brand { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; font-size: 15px; font-weight: 700; letter-spacing: .04em; }
+        .brand-name { display: flex; align-items: center; gap: 12px; }
+        .nav-link { color: #b6f7e1; font-size: 13px; font-weight: 600; letter-spacing: 0; text-decoration: none; }
+        .nav-link:hover { text-decoration: underline; }
         .mark { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; color: #0b1020; background: #9af0d2; font-size: 20px; }
         .card { padding: clamp(24px, 6vw, 40px); border: 1px solid #29324d; border-radius: 20px; background: rgba(15, 22, 43, .9); box-shadow: 0 24px 80px #0005; }
         .eyebrow { margin: 0 0 10px; color: #9af0d2; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
@@ -56,7 +59,10 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST' && ($_POST['action'] ?? '') ==
 </head>
 <body>
 <main>
-    <div class="brand"><span class="mark" aria-hidden="true">K</span><span>GETKEY</span></div>
+    <div class="brand">
+        <div class="brand-name"><span class="mark" aria-hidden="true">K</span><span>GETKEY</span></div>
+        <a class="nav-link" href="/generator.php">Generate a key</a>
+    </div>
     <section class="card" aria-labelledby="page-title">
         <p class="eyebrow">License portal</p>
         <h1 id="page-title">Verify your key</h1>
