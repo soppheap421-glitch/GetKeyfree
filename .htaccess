@@ -1,0 +1,10 @@
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^api/(verify|keys)/?$ api.php?endpoint=$1 [QSA,L]
+</IfModule>
+
+<Files "api.php">
+    Require all granted
+</Files>
